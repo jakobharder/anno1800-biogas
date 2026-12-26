@@ -629,6 +629,9 @@
         <ItemEffect>
           <EffectTargets>
             <Item>
+              <GUID>101269</GUID> <!-- cattle farm -->
+            </Item>
+            <Item>
               <GUID>101272</GUID>
             </Item>
             <Item>
